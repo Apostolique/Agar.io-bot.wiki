@@ -1,8 +1,9 @@
-###Escaping
-
-Crude idea:
-I believe the best way to handle escaping would be to have a variable hold the position of every enemies that it sees even if they get out of the visible screen. This allows for establishing explorable regions.
-
-I believe a new cluster type should be created. One which would offer a compromise between eating food and running away. Based on enemy positions along side our own position, set down the new cluster type. With the right cluster value, the bot would decide to prioritize that new cluster instead of the food.
-
-How those clusters are generated and where they will be placed still needs to be worked out.
+* Figure out a math formula the can rank clusters based on their value, their distance as well as their angle relative to a safe angle range.
+* Instead of using the main array that contains all the blobs (Virus, opponents, food, etc), create a an intermediate array that can be preserved between each server updates, then compute the difference between the main array and the intermediate array. This will make it possible to know the direction that blobs are moving in, as well as know where they were headed to before exiting the map. Using that new array instead should make the overall algorithm more stable as enemies won't just disappear off the borders and make the food finding / escaping wacky when they suddenly get in vision.
+* Find a way to fade out enemies when they are far enough. Instead of making them either considered or not considered, they should gradually fade out until their aren't part of the algorithm anymore.
+* Add an efficient splitting algorithm that handles enemies around.
+* Adjust the escaping algorithm to work even when split in multiple parts. This can be done by generating enemy angles for each separate blobs, then merging the data into one.
+* Handle viruses separately from enemies. The angle for viruses is a bit more complicated than normal enemies as it needs to be computed from their edge to our edge instead of their edge to our center.
+* Add code to send viruses towards enemies.
+* Strategical virus splitting needs to be added as a defense mechanism.
+* Emergency splitting needs to be done when it is impossible to escape.
