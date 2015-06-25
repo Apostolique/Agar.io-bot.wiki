@@ -8,4 +8,4 @@
 * Add code to send viruses towards enemies.
 * Strategical virus splitting needs to be added as a defense mechanism.
 * Emergency splitting needs to be done when it is impossible to escape.
-* The wall and corner code needs to be adjusted. A wall is only meaningful in relation to the enemies that are in the area. By itself, a wall is not an enemy.
+* <del>The wall and corner code needs to be adjusted. A wall is only meaningful in relation to the enemies that are in the area. By itself, a wall is not an enemy.</del> This was partially done. Next will be to base it on actual enemies.
