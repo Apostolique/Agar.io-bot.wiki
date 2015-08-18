@@ -6,4 +6,4 @@ There are currently three pages:
 * [Algorithms](https://github.com/Apostolique/Agar.io-bot/wiki/Algoritms)
 * [Plans](https://github.com/Apostolique/Agar.io-bot/wiki/Plans)
 * [Suggestions](https://github.com/Apostolique/Agar.io-bot/wiki/Suggestions)
-* [Alternate Bots](https://github.com/Apostolique/Agar.io-bot/wiki/Alternate-Bots)
+* [Alternate Bots (Bots that use the AposLauncher)](https://github.com/Apostolique/Agar.io-bot/wiki/Alternate-Bots)
