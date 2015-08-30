@@ -21,7 +21,7 @@ window.botList.push(new QuickBot());
 window.updateBotList();
 ````
 
-You can name your bot using "this.name". It's best to also include the version number that way it's easier to debug problems and make sure everyone is on the same version.
+You can name your bot using "this.name". It's best to also include the version number, that way it's easier to debug problems and make sure everyone is on the same version.
 
 If you want to add special features to your bot with key press toggles, you can use "this.keyAction" and then check for key codes.
 
