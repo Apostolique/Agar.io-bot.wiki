@@ -2,7 +2,7 @@ Since the client code for Agar gets obfuscated and the useful variable names kee
 
 This layer is what I call the "Launcher".
 
-Here is the template code if you want to make a bot:
+Here is the template code if you want to make a bot that only follows the player's mouse. It takes the player's mouse in the screen coordination system and converts it into the game's coordinate system:
 
 ````
 window.botList = window.botList || [];
