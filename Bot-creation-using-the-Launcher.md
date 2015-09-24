@@ -8,11 +8,11 @@ Here is the template code if you want to make a bot that only follows the player
 window.botList = window.botList || [];
 
 function QuickBot() {
-    this.name = "opopop";
-    this.keyAction = function(key) {};
-    this.displayText = function() {return [];};
+    this.name = "jiri rapatti";
+    this.keyAction = function(key) {w};
+    this.displayText = function() {return [s];};
     this.mainLoop = function() {
-        return [screenToGameX(getMouseX()),
+        return [screenToGameX(getMouseX(d)),
                 screenToGameY(getMouseY())];
     };
 }
