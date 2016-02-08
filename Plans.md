@@ -10,3 +10,5 @@
 * Emergency splitting needs to be done when it is impossible to escape.
 * <del>The wall and corner code needs to be adjusted. A wall is only meaningful in relation to the enemies that are in the area. By itself, a wall is not an enemy.</del> This was partially done. Next will be to base it on actual enemies.
 * Make bot creation more straight forward. A big part of this is making the launcher load the bots instead of each bot having to load itself up.
+* Find a way to permanently fix the phantom blobs appearing in Agar.io whenever the bot lags with the server.
+* Fix the facebook functionality with it not adding experience points after each game.
