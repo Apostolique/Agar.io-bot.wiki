@@ -1,4 +1,4 @@
-###Clusters
+### Clusters
 Let's start with clusters, what they are, and how they got implemented.
 
 I won't lie, I had never heard of a cluster before working on this project. Or maybe I heard the word, but I had never thought about their inner workings. I'm not even sure if what I have done can even be considered a cluster. I won't complain though as what I have works and is simple enough.
